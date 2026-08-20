@@ -1,0 +1,6 @@
+numpy>=1.26
+opencv-python>=4.9
+torch>=2.2
+matplotlib>=3.8
+pyserial>=3.5
+jupyter>=1.0
