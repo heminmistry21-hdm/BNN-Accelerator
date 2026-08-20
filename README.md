@@ -9,8 +9,6 @@ An end-to-end binary neural network (BNN) project that takes PCB imagery from an
 
 The prototype was developed in AMD Vivado and tested through behavioral simulation and an FPGA implementation workflow targeting the Digilent Basys 3. The current proof-of-concept weights produced approximately **60% observed classification accuracy** in the author's tests. That figure is run- and dataset-specific, not a benchmark claim; retraining, class balancing, threshold calibration, and batch-normalization folding are the clearest paths to improvement.
 
-![Vivado synthesized schematic](docs/images/synthesized-schematic.png)
-
 ## Highlights
 
 - Complete path from annotated PCB images to FPGA-ready binary memories
@@ -125,7 +123,7 @@ python -m venv .venv
 pip install -r software/requirements.txt
 ```
 
-Place the annotated source data as described in [data/README.md](data/README.md), then run:
+
 
 ```bash
 python software/preprocess_dataset.py data/raw data/patches --seed 42
